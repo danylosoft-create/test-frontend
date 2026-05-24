@@ -1,0 +1,271 @@
+.workflow-step {
+  border: 1px solid #e5e5ea;
+  border-radius: 8px;
+  background: #fff;
+  overflow: hidden;
+  transition: border-color 0.2s;
+  flex-shrink: 0;
+}
+
+.workflow-step--running {
+  border-color: #ff9f0a;
+}
+.workflow-step--success {
+  border-color: #34c759;
+}
+.workflow-step--failed {
+  border-color: #ff3b30;
+}
+
+.workflow-step-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 12px;
+  background: #fafafa;
+  border-bottom: 1px solid #e5e5ea;
+}
+
+.workflow-step-title {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+  flex: 1;
+  overflow: hidden;
+}
+
+.workflow-step-num {
+  font-size: 10px;
+  font-weight: 700;
+  color: #fff;
+  background: #c7c7cc;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: background 0.2s;
+}
+
+.workflow-step--running .workflow-step-num {
+  background: #ff9f0a;
+}
+.workflow-step--success .workflow-step-num {
+  background: #34c759;
+}
+.workflow-step--failed .workflow-step-num {
+  background: #ff3b30;
+}
+
+.workflow-step-icon {
+  font-size: 14px;
+}
+
+.workflow-step-title-text {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.workflow-step-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #1d1d1f;
+  line-height: 1.3;
+}
+
+.workflow-step-summary {
+  font-size: 10px;
+  color: #8e8e93;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.workflow-step-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.workflow-step-badge {
+  font-size: 10px;
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.workflow-step-badge.running {
+  background: #fff4e0;
+  color: #c07800;
+}
+.workflow-step-badge.success {
+  background: #e8faf0;
+  color: #1a8a3a;
+}
+.workflow-step-badge.failed {
+  background: #fff0f0;
+  color: #cc2200;
+}
+
+.workflow-step-move {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.workflow-step-move-btn {
+  background: transparent;
+  border: none;
+  font-size: 10px;
+  line-height: 1;
+  color: #c7c7cc;
+  cursor: pointer;
+  padding: 1px 3px;
+  transition: color 0.1s;
+}
+
+.workflow-step-move-btn:hover:not(:disabled) {
+  color: #1d1d1f;
+}
+.workflow-step-move-btn:disabled {
+  opacity: 0.25;
+  cursor: default;
+}
+
+.workflow-step-delete {
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  line-height: 1;
+  color: #c7c7cc;
+  cursor: pointer;
+  padding: 0 2px;
+  transition: color 0.1s;
+}
+
+.workflow-step-delete:hover {
+  color: #ff3b30;
+}
+
+.workflow-step-body {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.workflow-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.workflow-field-label {
+  font-size: 11px;
+  font-weight: 500;
+  color: #6e6e73;
+}
+
+.workflow-field-required {
+  color: #ff3b30;
+}
+
+.workflow-field-input {
+  padding: 7px 9px;
+  border: 1px solid #d2d2d7;
+  border-radius: 6px;
+  font-size: 12px;
+  font-family: inherit;
+  color: #1d1d1f;
+  background: #fff;
+  outline: none;
+  width: 100%;
+  box-sizing: border-box;
+  transition:
+    border-color 0.15s,
+    box-shadow 0.15s,
+    background 0.15s;
+}
+
+.workflow-field-input:focus {
+  border-color: #0071e3;
+  box-shadow: 0 0 0 2px rgba(0, 113, 227, 0.18);
+}
+
+.workflow-field-input:disabled {
+  background: #f5f5f7;
+  color: #8e8e93;
+  cursor: default;
+}
+
+.workflow-field-input.is-invalid {
+  border-color: #ff3b30;
+  background: #fff5f5;
+}
+
+.workflow-field-input.is-invalid:focus {
+  box-shadow: 0 0 0 2px rgba(255, 59, 48, 0.18);
+}
+
+.workflow-field-textarea {
+  resize: vertical;
+  min-height: 58px;
+  line-height: 1.4;
+}
+
+.workflow-kvpairs {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.workflow-kvpairs.is-invalid .workflow-kv-add {
+  border-color: #ff3b30;
+}
+
+.workflow-kvrow {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+
+.workflow-kvrow .workflow-field-input {
+  flex: 1;
+  min-width: 0;
+}
+
+.workflow-kv-add {
+  background: transparent;
+  border: 1px dashed #c7c7cc;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 500;
+  color: #0071e3;
+  cursor: pointer;
+  padding: 5px 8px;
+  text-align: left;
+  font-family: inherit;
+  transition:
+    background 0.1s,
+    border-color 0.1s;
+  width: 100%;
+}
+
+.workflow-kv-add:hover {
+  background: rgba(0, 113, 227, 0.05);
+  border-color: #0071e3;
+}
+
+.workflow-field-select {
+  appearance: none;
+  background-repeat: no-repeat;
+  background-position: right 9px center;
+  padding-right: 28px;
+  cursor: pointer;
+}

@@ -39,6 +39,7 @@
   background: #ffffff;
   display: flex;
   flex-direction: column;
+  position: relative;
 }
 
 .inspector-header {
@@ -71,6 +72,9 @@
 
 .inspector-body {
   flex: 1;
+  min-height: 0;
   padding: 16px;
-  overflow: auto;
+  overflow: visible;
+  display: flex;
+  flex-direction: column;
 }

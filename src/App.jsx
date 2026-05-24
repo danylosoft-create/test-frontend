@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { WorkflowPanel } from './components'
 import './App.css'
 
 export default function App() {
@@ -30,7 +31,7 @@ export default function App() {
             </button>
           </header>
           <div className="inspector-body">
-            {/* developer logic goes here */}
+            <WorkflowPanel />
           </div>
         </aside>
       )}

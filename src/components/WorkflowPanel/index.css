@@ -1,0 +1,125 @@
+.workflow-panel {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+}
+
+.workflow-label {
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #8e8e93;
+  margin: 0 0 6px;
+  flex-shrink: 0;
+}
+
+.workflow-section {
+  flex-shrink: 0;
+  margin-bottom: 4px;
+}
+
+.workflow-trigger-chip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 11px;
+  background: #f5f5f7;
+  border: 1px solid #e5e5ea;
+  border-radius: 6px;
+  font-size: 13px;
+  color: #1d1d1f;
+  font-weight: 500;
+}
+
+.workflow-connector {
+  text-align: center;
+  font-size: 13px;
+  color: #c7c7cc;
+  margin: 6px 0 8px;
+  flex-shrink: 0;
+  user-select: none;
+}
+
+.workflow-steps {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.workflow-empty {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 28px 0;
+  color: #c7c7cc;
+  text-align: center;
+}
+
+.workflow-empty-icon { font-size: 26px; opacity: 0.6; }
+.workflow-empty-text { font-size: 12px; }
+
+.workflow-add-btn {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 12px;
+  flex-shrink: 0;
+  background: transparent;
+  border: 1px dashed #c7c7cc;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #0071e3;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.workflow-add-btn:hover:not(:disabled) {
+  background: rgba(0, 113, 227, 0.05);
+  border-color: #0071e3;
+}
+
+.workflow-add-btn:disabled { opacity: 0.45; cursor: default; }
+
+.workflow-run {
+  flex-shrink: 0;
+  border-top: 1px solid #e5e5ea;
+  padding-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.workflow-run-btn {
+  width: 100%;
+  padding: 9px;
+  background: #0071e3;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.workflow-run-btn:hover:not(:disabled) { background: #0262c2; }
+.workflow-run-btn:disabled { opacity: 0.4; cursor: default; }
+
+.workflow-run-message {
+  text-align: center;
+  font-size: 12px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.workflow-run-message.success { color: #34c759; }
+.workflow-run-message.error   { color: #ff3b30; }
